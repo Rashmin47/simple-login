@@ -1,0 +1,195 @@
+:root {
+  --image-0: url(graphics0.png);
+  --custom-width: 100vw;
+  --design-width: 430;
+  --ratio: calc(var(--custom-width) / var(--design-width));
+}
+.container{
+  background-color: #fff;
+  border-radius: 30px;
+  box-shadow: 0 5px 15px rgba(255, 255, 255, 0.35);
+  position: relative;
+  overflow: hidden;
+  width: 768px;
+  max-width: 100%;
+  min-height: 480px;
+}
+
+
+/* Default classes */
+.pos-abs {
+  position: absolute;
+}
+.object-fit {
+  object-fit: cover;
+}
+.fill-parent {
+  width: 100%;
+  height: 100%;
+}
+.bg-contain {
+  background-size: contain;
+}
+.bg-cover {
+  background-size: cover;
+}
+.bg-auto {
+  background-size: auto;
+}
+.bg-crop {
+  background-size: 100% 100%;
+}
+.bg-no-repeat {
+  background-repeat: no-repeat;
+}
+.pos-init {
+  top: 50px;
+  left: 0px;
+}
+.image-div {
+  background-color: transparent;
+  background-position: center;
+}
+
+/* Body and parent div styles */
+body {
+  margin: 20px;
+  padding: 50px;
+}
+.parent-div {
+  position: relative;
+  width: var(--custom-width);
+  height: calc(932 * var(--ratio));
+  overflow: hidden;
+  margin: auto;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+/* iPhone styles */
+.iphone-14--15-p-12 {
+  width: 100%;
+  height: 100%;
+  top: 0%;
+  left: 0%;
+  opacity: 1;
+  z-index: 1;
+  transform: rotate(0deg);
+  overflow: hidden;
+  background: #ffffff;
+}
+.rectangle-3-135 {
+  width: 100%;
+  height: 100%;
+  top: 0%;
+  left: 0%;
+  opacity: 1;
+  z-index: 0;
+  transform: rotate(0deg);
+  background: radial-gradient(#22afff 0%, #0075ff 100%);
+}
+.rectangle-4-144 {
+  width: 100%;
+  height: 9.55%;
+  top: 0%;
+  left: 0%;
+  opacity: 1;
+  z-index: 6;
+  transform: rotate(0deg);
+  background: #001529;
+}
+.nodeBg-18 {
+  opacity: 1;
+}
+.rectangle-2-18 {
+  width: 83.26%;
+  height: 8.69%;
+  top: 0%;
+  left: 0%;
+  opacity: 1;
+  z-index: 15;
+  transform: rotate(0deg);
+  overflow: hidden;
+}
+.bars-146 {
+  width: 13.26%;
+  height: 5.69%;
+  top: 3%;
+  left: 81.16%;
+  opacity: 1;
+  z-index: 7;
+  transform: rotate(0deg);
+  text-align: right;
+  line-height: 0px;
+}
+.bars-146-0 {
+  font-size: calc(31 * var(--ratio));
+  font-family: 'Font Awesome 5 Free';
+  font-weight: 900;
+  letter-spacing: calc(-0.96 * var(--ratio));
+  line-height: calc(38.4 * var(--ratio));
+  color: #ffffff;
+}
+.nodeBg-17 {
+  opacity: 1;
+}
+.rectangle-1-17 {
+  width: 85.35%;
+  height: 51.18%;
+  top: 15.02%;
+  left: -7.91%;
+  opacity: 1;
+  z-index: 1;
+  transform: rotate(0deg);
+  overflow: hidden;
+  mix-blend-mode: normal;
+}
+.let-19, .the-137, .game-138, .begin-139 {
+  text-align: right;
+  line-height: 0px;
+}
+.let-19-0, .the-137-0, .game-138-0, .begin-139-0 {
+  font-size: calc(47 * var(--ratio));
+  font-family: 'Inter';
+  font-weight: 700;
+  letter-spacing: calc(-1.44 * var(--ratio));
+  line-height: calc(57.6 * var(--ratio));
+}
+.let-19-0 {
+  color: #0ff9c0;
+}
+.the-137-0, .game-138-0 {
+  color: #ffffff;
+}
+.game-138-0, .begin-139-0 {
+  -webkit-text-stroke: 1.8px #ffffff;
+  background-clip: text;
+}
+.begin-139-0 {
+  -webkit-text-stroke: 1.8px #0ff9c0;
+}
+.nodeBg-224 {
+  opacity: 1;
+  background-image: var(--image-0);
+}
+.ellipse-1-224 {
+  width: 18.57%;
+  height: 7.44%;
+  top: 74%;
+  left: 15.39%;
+  opacity: 1;
+  z-index: 14;
+  transform: rotate(0deg);
+  overflow: hidden;
+}
+.rectangle-10-223 {
+  width: 86.98%;
+  height: 8.48%;
+  top: 74.89%;
+  left: 7.44%;
+  opacity: 1;
+  z-index: 13;
+  transform: rotate(0deg);
+  border-radius: 20px;
+  background: #010101;
+}
